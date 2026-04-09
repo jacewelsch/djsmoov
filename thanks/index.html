@@ -3,14 +3,27 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Thanks!</title>
+  <title>Thanks! | DJ Smoov</title>
+  <meta name="theme-color" content="#000000" />
   <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
+  <header class="container">
+    <h1 class="title">DJ Smoov</h1>
+  </header>
+
   <main class="container">
-    <h1>You're all set ✅</h1>
-    <p>Thanks — I got your request. I’ll text you back soon.</p>
-    <a href="/" class="btn">Back to home</a>
+    <div class="card" style="max-width:520px;margin:0 auto">
+      <h2>You're all set</h2>
+      <p class="muted">Thanks — I got your request. I'll text you back soon.</p>
+      <a href="/" class="btn">Back to home</a>
+    </div>
   </main>
+
+  <footer class="container footer">
+    <small class="muted">© <span id="year"></span> DJ Smoov</small>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
